@@ -1,0 +1,21 @@
+country,iso3_code,year,unemployment_rate,employment_to_population_ratio,labor_force_participation_rate,informal_employment_rate,youth_unemployment_rate,gdp_growth,gdp_per_capita,gdp_per_person_employed,industry_value_added,gross_capital_formation,youth_unemp_gap,income_tier
+India,IND,2022,4.8,52.6,55.4,88.2,23.2,7.0,2389,19400,25.3,31.4,18.4,Lower-Income Tier
+United States,USA,2022,3.6,59.3,62.2,17.0,8.0,2.5,76330,145000,17.6,21.4,4.4,Higher-Income Tier
+Germany,DEU,2022,3.1,77.4,80.0,8.0,5.8,1.4,48720,103000,29.4,22.0,2.6999999999999997,Middle-Income Tier
+Brazil,BRA,2022,9.3,56.3,62.0,39.0,19.0,3.0,10380,31000,20.7,18.5,9.7,Lower-Income Tier
+South Africa,ZAF,2022,28.8,39.5,56.0,33.0,59.0,1.9,6760,25000,24.2,15.1,30.2,Lower-Income Tier
+Japan,JPN,2022,2.6,60.9,62.8,8.0,4.5,1.0,33950,82000,29.0,25.4,1.9,Middle-Income Tier
+Canada,CAN,2022,5.3,61.4,65.2,10.0,10.1,3.8,55360,105000,24.5,23.0,4.8,Higher-Income Tier
+Australia,AUS,2022,3.7,64.2,66.8,10.0,8.0,3.8,65090,108000,25.0,23.7,4.3,Higher-Income Tier
+Mexico,MEX,2022,3.3,58.4,60.5,55.0,6.5,3.7,12780,43000,33.3,23.5,3.2,Middle-Income Tier
+Indonesia,IDN,2022,5.9,64.0,68.0,60.0,13.0,5.3,4780,14000,39.9,29.0,7.1,Lower-Income Tier
+India,IND,2023,4.2,53.1,55.8,88.0,17.5,8.2,2485,20200,25.0,32.4,13.3,Lower-Income Tier
+United States,USA,2023,3.6,59.8,62.6,17.0,8.3,2.9,81695,149000,17.4,21.0,4.700000000000001,Higher-Income Tier
+Germany,DEU,2023,3.0,77.5,80.1,8.0,5.7,-0.3,52700,104000,28.8,21.0,2.7,Higher-Income Tier
+Brazil,BRA,2023,8.0,57.0,62.0,39.0,18.0,3.2,10890,31800,21.0,17.8,10.0,Middle-Income Tier
+South Africa,ZAF,2023,32.1,40.0,59.0,33.0,60.0,0.7,6250,25100,24.0,15.0,27.9,Lower-Income Tier
+Japan,JPN,2023,2.6,61.0,62.9,8.0,4.4,1.5,33850,83000,28.6,25.0,1.8000000000000003,Middle-Income Tier
+Canada,CAN,2023,5.4,61.8,65.3,10.0,10.2,1.5,53430,106000,24.0,22.0,4.799999999999999,Higher-Income Tier
+Australia,AUS,2023,3.7,64.5,67.0,10.0,8.1,2.1,64710,110000,24.8,22.5,4.3999999999999995,Higher-Income Tier
+Mexico,MEX,2023,2.8,59.0,60.8,55.0,6.4,3.2,13920,44500,32.8,24.0,3.6000000000000005,Middle-Income Tier
+Indonesia,IDN,2023,5.3,64.5,68.2,60.0,12.8,5.0,4920,14500,40.1,28.5,7.500000000000001,Lower-Income Tier
