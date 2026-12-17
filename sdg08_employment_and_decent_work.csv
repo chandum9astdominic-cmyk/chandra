@@ -1,0 +1,21 @@
+country,iso3_code,year,unemployment_rate,employment_to_population_ratio,labor_force_participation_rate,informal_employment_rate,youth_unemployment_rate
+India,IND,2022,4.8,52.6,55.4,88.2,23.2
+United States,USA,2022,3.6,59.3,62.2,17.0,8.0
+Germany,DEU,2022,3.1,77.4,80.0,8.0,5.8
+Brazil,BRA,2022,9.3,56.3,62.0,39.0,19.0
+South Africa,ZAF,2022,28.8,39.5,56.0,33.0,59.0
+Japan,JPN,2022,2.6,60.9,62.8,8.0,4.5
+Canada,CAN,2022,5.3,61.4,65.2,10.0,10.1
+Australia,AUS,2022,3.7,64.2,66.8,10.0,8.0
+Mexico,MEX,2022,3.3,58.4,60.5,55.0,6.5
+Indonesia,IDN,2022,5.9,64.0,68.0,60.0,13.0
+India,IND,2023,4.2,53.1,55.8,88.0,17.5
+United States,USA,2023,3.6,59.8,62.6,17.0,8.3
+Germany,DEU,2023,3.0,77.5,80.1,8.0,5.7
+Brazil,BRA,2023,8.0,57.0,62.0,39.0,18.0
+South Africa,ZAF,2023,32.1,40.0,59.0,33.0,60.0
+Japan,JPN,2023,2.6,61.0,62.9,8.0,4.4
+Canada,CAN,2023,5.4,61.8,65.3,10.0,10.2
+Australia,AUS,2023,3.7,64.5,67.0,10.0,8.1
+Mexico,MEX,2023,2.8,59.0,60.8,55.0,6.4
+Indonesia,IDN,2023,5.3,64.5,68.2,60.0,12.8
